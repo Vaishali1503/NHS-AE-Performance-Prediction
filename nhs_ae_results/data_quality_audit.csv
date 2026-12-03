@@ -1,0 +1,2 @@
+raw_rows,source_months,total_rows_removed,provider_rows_before_exclusions,invalid_rows_removed,valid_rows,unique_providers,months_after_cleaning
+3743,19,19,3724,232,3492,195,19

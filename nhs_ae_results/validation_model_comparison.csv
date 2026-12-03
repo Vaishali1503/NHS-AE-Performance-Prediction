@@ -1,0 +1,6 @@
+model,config,MAE_pp,RMSE_pp,R2
+Persistence,previous-month percentage,1.5180366648673378,2.2234007898514965,0.9733834610049992
+Random Forest,"{""n_estimators"": 200, ""max_depth"": 6, ""min_samples_leaf"": 3}",1.5359280376285522,2.237393746267977,0.9730473847934412
+Random Forest,"{""n_estimators"": 300, ""max_depth"": null, ""min_samples_leaf"": 5}",1.5525295650891344,2.261490946764293,0.9724636877079641
+Random Forest,"{""n_estimators"": 300, ""max_depth"": 10, ""min_samples_leaf"": 2}",1.5624904128632113,2.269832783061085,0.9722601697086518
+Linear Regression,default,1.6968900402698845,2.34911075597439,0.970288603972638

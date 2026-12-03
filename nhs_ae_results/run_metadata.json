@@ -1,0 +1,13 @@
+{
+  "python": "3.9.12",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "pandas": "1.4.2",
+  "numpy": "1.21.5",
+  "sklearn": "1.0.2",
+  "reporting_months": 19,
+  "supervised_rows": 3294,
+  "ml_executed": true,
+  "random_seed": 42,
+  "data_directory": "C:\\NHS A&E Project\\nhs_monthly_originals",
+  "source_url": "https://www.england.nhs.uk/statistics/statistical-work-areas/ae-waiting-times-and-activity/"
+}
